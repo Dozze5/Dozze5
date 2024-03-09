@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Anmol Chourasiya
 - 👀 I’m interested in Me
-- 🌱 I’m currently learning `Python` `JavaScript` `C++`
+- 🌱 I’m currently on `Data Structure Spree`
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me
 - 
